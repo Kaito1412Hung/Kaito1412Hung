@@ -1,3 +1,10 @@
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header.svg" width="100%" alt="Trần Quang Hưng">
+  </picture>
+</h1>
+
 ## 🛠️ Tech Stack & Skills
 
 **💬 Languages**
